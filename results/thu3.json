@@ -1,0 +1,89 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Bat augmentation don gian (lat ngang, HSV, dich chuyen, thu phong) tren cau hinh loc anh ban ngay.",
+    "real": 2,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "rain": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.5
+    },
+    "offline": {},
+    "iterations": 600,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 60,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 100,
+  "labels": "2c1496037d92",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 18,
+        "fp": 14,
+        "ap50": 50.4,
+        "recall": 69.2,
+        "precision": 56.2
+      },
+      "car": {
+        "support": 103,
+        "tp": 67,
+        "fp": 18,
+        "ap50": 71.2,
+        "recall": 65.0,
+        "precision": 78.8
+      },
+      "all": {
+        "support": 129,
+        "tp": 85,
+        "fp": 32,
+        "ap50": 60.8,
+        "recall": 65.9,
+        "precision": 72.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 95.5,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 97.7,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}

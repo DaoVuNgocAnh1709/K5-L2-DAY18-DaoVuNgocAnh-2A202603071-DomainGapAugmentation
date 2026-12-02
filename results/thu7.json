@@ -1,0 +1,89 @@
+{
+  "name": "thu7",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giu cong thuc thang cua thu3 (freeze=10, khong mosaic), nang imgsz=640 va iterations=800 de tang nhan dien person va car nho.",
+    "real": 2,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "rain": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.5
+    },
+    "offline": {},
+    "iterations": 800,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 60,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 144,
+  "labels": "2c1496037d92",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 13,
+        "fp": 11,
+        "ap50": 59.7,
+        "recall": 50.0,
+        "precision": 54.2
+      },
+      "car": {
+        "support": 103,
+        "tp": 71,
+        "fp": 16,
+        "ap50": 74.9,
+        "recall": 68.9,
+        "precision": 81.6
+      },
+      "all": {
+        "support": 129,
+        "tp": 84,
+        "fp": 27,
+        "ap50": 67.3,
+        "recall": 65.1,
+        "precision": 75.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 99.6,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

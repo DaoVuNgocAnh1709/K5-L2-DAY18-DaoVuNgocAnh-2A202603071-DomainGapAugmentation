@@ -1,0 +1,91 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Them augmentation nang cao mosaic=0.8 va mixup=0.1 de cai thien phat hien vat nho va bi che khuat.",
+    "real": 2,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "rain": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.5,
+      "mosaic": 0.8,
+      "mixup": 0.1
+    },
+    "offline": {},
+    "iterations": 800,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 60,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 134,
+  "labels": "2c1496037d92",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 13,
+        "fp": 17,
+        "ap50": 38.5,
+        "recall": 50.0,
+        "precision": 43.3
+      },
+      "car": {
+        "support": 103,
+        "tp": 66,
+        "fp": 13,
+        "ap50": 69.8,
+        "recall": 64.1,
+        "precision": 83.5
+      },
+      "all": {
+        "support": 129,
+        "tp": 79,
+        "fp": 30,
+        "ap50": 54.1,
+        "recall": 61.2,
+        "precision": 72.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 99.3,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "note": "Giu cong thuc thang cua thu3 (freeze=10, khong mosaic), nang imgsz=640 va iterations=800 de tang nhan dien person va car nho.",
+  "real": 2,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {},
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 10
+}

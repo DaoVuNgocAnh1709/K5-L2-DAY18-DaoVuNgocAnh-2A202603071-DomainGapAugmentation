@@ -1,0 +1,28 @@
+{
+  "note": "Tu thu7 (imgsz=640, freeze=10, khong mosaic), tang real=3 va them offline FDA + paste_car/person nhe len anh synth.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.3,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 2,
+    "paste_person": 2
+  },
+  "iterations": 1000,
+  "imgsz": 640,
+  "freeze": 10
+}

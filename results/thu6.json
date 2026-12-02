@@ -1,0 +1,98 @@
+{
+  "name": "thu6",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Ket hop loc synth ban ngay, FDA + paste vat nho, mosaic, tang imgsz=640 va freeze=0 de toi uu AP50 car va person.",
+    "real": 4,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "rain": 0,
+      "fog": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.3,
+      "translate": 0.1,
+      "scale": 0.5,
+      "mosaic": 0.7
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda",
+      "paste_car": 3,
+      "paste_person": 3,
+      "blur": 0.6,
+      "jpeg": 30
+    },
+    "iterations": 1200,
+    "imgsz": 640,
+    "freeze": 0
+  },
+  "train_images": {
+    "real": 120,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "0",
+  "train_seconds": 219,
+  "labels": "2c1496037d92",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 14,
+        "fp": 12,
+        "ap50": 40.2,
+        "recall": 53.8,
+        "precision": 53.8
+      },
+      "car": {
+        "support": 103,
+        "tp": 70,
+        "fp": 21,
+        "ap50": 72.8,
+        "recall": 68.0,
+        "precision": 76.9
+      },
+      "all": {
+        "support": 129,
+        "tp": 84,
+        "fp": 33,
+        "ap50": 56.5,
+        "recall": 65.1,
+        "precision": 71.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 5,
+        "ap50": 99.0,
+        "recall": 96.2,
+        "precision": 83.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 3,
+        "ap50": 99.6,
+        "recall": 100.0,
+        "precision": 88.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 8,
+        "ap50": 99.3,
+        "recall": 97.9,
+        "precision": 85.5
+      }
+    }
+  }
+}
